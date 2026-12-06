@@ -571,7 +571,7 @@ input,select{font-size:max(16px,1em)!important;}
     .sc-row.st-abwesend{border-left-color:var(--orange);background:var(--orange-light);}
     .sc-row.st-unentschuldigt{border-left-color:var(--red);background:var(--red-light);}
     .sc-row-num{font-size:.68rem;color:var(--text-muted);width:16px;text-align:right;flex-shrink:0;}
-    /* Kündigungs-Vermerk: ⓘ ersetzt die laufende Nummer, Klick klappt den Text darunter auf */
+    /* s-Vermerk: ⓘ ersetzt die laufende Nummer, Klick klappt den Text darunter auf */
     .sc-kuend{display:inline-flex;align-items:center;justify-content:center;background:none;border:none;padding:4px;margin:-4px;line-height:0;color:var(--orange-dark,var(--orange));cursor:pointer;border-radius:50%;}
     .sc-kuend svg{width:16px;height:16px;}
     .sc-kuend:active{background:var(--orange-light);}
@@ -6728,10 +6728,10 @@ function avatarImgError(imgEl,sid){
 }
 
 
-/* Kündigungs-Vermerk (vom Admin am Schüler gesetzt) */
+/* s-Vermerk (vom Admin am Schüler gesetzt) */
 function kuendTextL(s){
   var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec((s&&s.kuendigung)||'');
-  return m?('Kündigung am '+m[3]+'.'+m[2]+'.'+m[1]):'';
+  return m?('Kündigung zum '+m[3]+'.'+m[2]+'.'+m[1]):'';
 }
 function kuendInfoL(sid){
   var el=document.getElementById('kuend-'+sid);
